@@ -4,7 +4,7 @@ A chess game where the pieces are alive. They fight duels, then turn to stone an
 
 Play it here: https://madebysourasith-sudo.github.io/living-chess-game/
 
-The menus are in French, the narrator speaks English. The page is about 42 MB, so the first load can take a moment.
+Beat five named opponents, play someone on the same screen, or send a link and play a friend. The menus are in English or French. The page is about 42 MB, so the first load can take a moment.
 
 ![The two queens fight a duel](preview.jpg)
 
